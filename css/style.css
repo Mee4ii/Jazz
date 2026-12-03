@@ -280,8 +280,8 @@ select:focus-visible {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 720px;
     min-height: 100svh;
+    min-height: 720px;
     padding: calc(var(--header-height) + 50px) 6% 80px;
     overflow: hidden;
     background-color: #080808;
@@ -584,13 +584,20 @@ select:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.instrument-card,
+.instrument-card > div {
+    min-width: 0;
+}
+
 .instrument-card small {
     display: block;
     margin-top: 3px;
     color: var(--color-gold);
     font-family: Georgia, serif;
     font-size: 10px;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.12em;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 /* ---------- Gallery ---------- */
@@ -1133,8 +1140,8 @@ select:focus-visible {
     }
 
     .hero {
-        min-height: 650px;
         min-height: 100svh;
+        min-height: 650px;
         padding-top: calc(var(--header-height) + 45px);
         background-position: center;
     }
@@ -1196,8 +1203,8 @@ select:focus-visible {
     }
 
     .hero {
-        min-height: 600px;
         min-height: 100svh;
+        min-height: 600px;
         padding-right: 5%;
         padding-left: 5%;
     }
@@ -1282,6 +1289,11 @@ select:focus-visible {
 
     .member-card p {
         font-size: 13px;
+    }
+
+    .instrument-card small {
+        font-size: 10px;
+        letter-spacing: 0.1em;
     }
 
     .category-title {
