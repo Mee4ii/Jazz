@@ -36,7 +36,7 @@ window.galleryData = {
         caption: "Buddy's Jazz Chori メンバー"
     }
 ]
-
+}
 
 
 /*
