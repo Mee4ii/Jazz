@@ -1,6 +1,6 @@
 
 /**
- * Buddy's Jazz Chori
+ * Buddy's Jazz Choir
  * ギャラリー写真データ
  *
  * 写真を追加するときは、該当カテゴリーの配列に
@@ -22,17 +22,17 @@ window.galleryData = {
         {
             src: "img/gallery/group/img2.png",
             alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
+            caption: "Buddy's Jazz Choir メンバー"
         },
         {
             src: "img/gallery/group/img5.jpg",
             alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
+            caption: "Buddy's Jazz Choir メンバー"
         },
         {
             src: "img/gallery/group/img6.jpg",
             alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
+            caption: "Buddy's Jazz Choir メンバー"
         }
     ]
 };
