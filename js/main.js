@@ -1,6 +1,6 @@
 
 /* ========================================
-   Buddy's Jazz Chori
+   Buddy's Jazz Choir
    Main JavaScript
 ======================================== */
 
@@ -697,7 +697,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ========================================
-   Buddy's Jazz Chori
+   Buddy's Jazz Choir
    Main JavaScript
 ======================================== */
 

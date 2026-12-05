@@ -1,6 +1,6 @@
 
 /* ========================================
-   Buddy's Jazz Chori
+   Buddy's Jazz Choir
    Gallery JavaScript
 ======================================== */
 
@@ -100,7 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const image = document.createElement("img");
 
-            image.alt = item.alt || "Buddy's Jazz Choriの写真";
+            image.alt = item.alt || "Buddy's Jazz Choirの写真";
             image.loading = "eager";
             image.decoding = "async";
 
@@ -323,7 +323,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!item || !lightboxImage) return;
 
         lightboxImage.alt =
-            item.alt || "Buddy's Jazz Choriの写真";
+            item.alt || "Buddy's Jazz Choirの写真";
 
         lightboxImage.src =
             new URL(item.src, document.baseURI).href;
