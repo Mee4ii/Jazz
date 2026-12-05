@@ -20,23 +20,22 @@ window.galleryData = {
     ],
 
     group: [
-        {
-            src: "img/gallery/group/img2.png",
-            alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
-        },
-        {
-            src: "img/gallery/group/img5.jpg",
-            alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
-        },
-        {
-            src: "img/gallery/group/img6.jpg",
-            alt: "メンバーの集合写真",
-            caption: "Buddy's Jazz Chori メンバー"
-        }
-    ]
-};
+    {
+        src: "img/gallery/group/img2.png",
+        alt: "メンバーの集合写真",
+        caption: "Buddy's Jazz Chori メンバー"
+    },
+    {
+        src: "img/gallery/group/img5.jpg",
+        alt: "メンバーの集合写真",
+        caption: "Buddy's Jazz Chori メンバー"
+    },
+    {
+        src: "img/gallery/group/img6.jpg",
+        alt: "メンバーの集合写真",
+        caption: "Buddy's Jazz Chori メンバー"
+    }
+]
 
 
 
