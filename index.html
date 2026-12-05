@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -13,7 +13,7 @@
     >
     <meta
         name="keywords"
-        content="Buddy's Jazz Chori, バディーズ, ジャズコーラス, 宮崎, 日向市, コーラス, 中野, 夢工房"
+        content="Buddy's Jazz Chori, バディーズ, ジャズコーラス, 宮崎, 日向市, コーラス, 中野,花工房"
     >
     <meta name="robots" content="index, follow">
 
@@ -29,6 +29,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallery.css">
 </head>
 
 <body>
@@ -92,16 +93,11 @@
                 </a>
             </div>
 
-            <a
-                href="#about"
-                class="scroll-indicator"
-                aria-label="下へスクロール"
-            >
+            <a href="#about" class="scroll-indicator" aria-label="下へスクロール">
                 <span>SCROLL</span>
                 <span class="scroll-line"></span>
             </a>
         </section>
-
 
         <!-- ABOUT -->
         <section class="section about" id="about">
@@ -146,7 +142,6 @@
             </div>
         </section>
 
-
         <!-- NEWS -->
         <section class="section news" id="news">
             <div class="section-inner">
@@ -161,7 +156,6 @@
 
                     <article class="news-item">
                         <span class="news-label">お知らせ</span>
-
                         <div>
                             <h3>Buddy's Jazz Chori 活動中</h3>
                             <p>
@@ -172,7 +166,6 @@
 
                     <article class="news-item">
                         <span class="news-label">ご案内</span>
-
                         <div>
                             <h3>活動体験・メンバー募集について</h3>
                             <p>
@@ -184,7 +177,6 @@
                 </div>
             </div>
         </section>
-
 
         <!-- EVENT -->
         <section class="section event" id="event">
@@ -210,11 +202,13 @@
                         <p class="event-mark">✦ JAZZ LIVE EVENT ✦</p>
 
                         <h3>
-                            音楽でつながる、<br>
-                            特別なひとときを。
+                            12月6日<br>
+                            ライブコンサート
                         </h3>
 
                         <p>
+                            場所：日向音楽堂<br>
+                            開場13：00　開演13：30<br>
                             Buddy's Jazz Choriの歌声を、ぜひお楽しみください。
                             皆さまと音楽を通じてつながれることを
                             楽しみにしています。
@@ -224,7 +218,6 @@
                 </div>
             </div>
         </section>
-
 
         <!-- MEMBERS -->
         <section class="section members" id="members">
@@ -239,7 +232,6 @@
                 <p class="members-intro">
                     それぞれの声を重ねながら、みんなでハーモニーをつくっています。
                 </p>
-
 
                 <!-- SOPRANO -->
                 <div class="member-category">
@@ -280,7 +272,6 @@
                     </div>
                 </div>
 
-
                 <!-- ALTO -->
                 <div class="member-category">
                     <h3 class="category-title">
@@ -312,7 +303,6 @@
                     </div>
                 </div>
 
-
                 <!-- INSTRUMENTS -->
                 <div class="member-category">
                     <h3 class="category-title">
@@ -343,7 +333,6 @@
             </div>
         </section>
 
-
         <!-- GALLERY -->
         <section class="section gallery" id="gallery">
             <div class="section-inner">
@@ -354,36 +343,76 @@
                     <p class="section-lead">活動の様子をご紹介します</p>
                 </div>
 
-                <div class="gallery-grid">
+                <!-- 活動風景 -->
+                <div class="gallery-category" data-gallery-category="activity">
+                    <h3 class="gallery-category-title">ACTIVITY</h3>
+                    <p class="gallery-category-description">日々の活動風景</p>
 
-                    <figure class="gallery-item">
-                        <img
-                            src="img/gallery01.jpg"
-                            alt="Buddy's Jazz Choriの活動風景"
-                            loading="lazy"
-                        >
-                    </figure>
+                    <div class="gallery-slider" data-gallery-slider="activity">
+                        <button class="gallery-prev" type="button" aria-label="前の写真">‹</button>
+                        <div class="gallery-viewport">
+                            <div class="gallery-track" id="galleryActivity"></div>
+                        </div>
+                        <button class="gallery-next" type="button" aria-label="次の写真">›</button>
+                    </div>
 
-                    <figure class="gallery-item">
-                        <img
-                            src="img/event01.jpg"
-                            alt="イベントの様子"
-                            loading="lazy"
-                        >
-                    </figure>
-
-                    <figure class="gallery-item">
-                        <img
-                            src="img/about.jpg"
-                            alt="グループの写真"
-                            loading="lazy"
-                        >
-                    </figure>
-
+                    <div class="gallery-dots" data-gallery-dots="activity"></div>
                 </div>
+
+                <!-- イベント -->
+                <div class="gallery-category" data-gallery-category="event">
+                    <h3 class="gallery-category-title">EVENT</h3>
+                    <p class="gallery-category-description">ライブ・イベント</p>
+
+                    <div class="gallery-slider" data-gallery-slider="event">
+                        <button class="gallery-prev" type="button" aria-label="前の写真">‹</button>
+                        <div class="gallery-viewport">
+                            <div class="gallery-track" id="galleryEvent"></div>
+                        </div>
+                        <button class="gallery-next" type="button" aria-label="次の写真">›</button>
+                    </div>
+
+                    <div class="gallery-dots" data-gallery-dots="event"></div>
+                </div>
+
+                <!-- グループ -->
+                <div class="gallery-category" data-gallery-category="group">
+                    <h3 class="gallery-category-title">GROUP</h3>
+                    <p class="gallery-category-description">メンバー・グループ写真</p>
+
+                    <div class="gallery-slider" data-gallery-slider="group">
+                        <button class="gallery-prev" type="button" aria-label="前の写真">‹</button>
+                        <div class="gallery-viewport">
+                            <div class="gallery-track" id="galleryGroup"></div>
+                        </div>
+                        <button class="gallery-next" type="button" aria-label="次の写真">›</button>
+                    </div>
+
+                    <div class="gallery-dots" data-gallery-dots="group"></div>
+                </div>
+
             </div>
         </section>
 
+        <!-- GALLERY LIGHTBOX -->
+        <div
+            class="gallery-lightbox"
+            id="galleryLightbox"
+            aria-hidden="true"
+            role="dialog"
+            aria-modal="true"
+            aria-label="写真の拡大表示"
+        >
+            <button class="lightbox-close" type="button" aria-label="閉じる">×</button>
+            <button class="lightbox-prev" type="button" aria-label="前の写真">‹</button>
+
+            <div class="lightbox-content">
+                <img class="lightbox-image" id="lightboxImage" src="" alt="">
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+            </div>
+
+            <button class="lightbox-next" type="button" aria-label="次の写真">›</button>
+        </div>
 
         <!-- RECRUITMENT -->
         <section class="section recruitment" id="recruitment">
@@ -402,89 +431,56 @@
 
                         <div class="recruitment-heading">
                             <span class="recruitment-icon" aria-hidden="true">♪</span>
-
                             <div>
-                                <h3>活動体験</h3>
+                                <h3>見学体験</h3>
                                 <p>まずは雰囲気を感じてみませんか？</p>
                             </div>
                         </div>
 
-                        <div
-                            id="trialOpen"
-                            class="recruitment-box recruitment-open"
-                            hidden
-                        >
+                        <div id="trialOpen" class="recruitment-box recruitment-open" hidden>
                             <span class="status status-open">受付中</span>
-                            <p>活動体験を受け付けています。</p>
-                            <a href="#application" class="text-link">
-                                体験を申し込む
-                            </a>
+                            <p>見学体験を受け付けています。</p>
+                            <a href="#application" class="text-link">体験を申し込む</a>
                         </div>
 
-                        <div
-                            id="trialClosed"
-                            class="recruitment-box recruitment-closed"
-                            hidden
-                        >
+                        <div id="trialClosed" class="recruitment-box recruitment-closed" hidden>
                             <span class="status status-closed">受付休止中</span>
-                            <p>現在、活動体験の受付を休止しています。</p>
+                            <p>現在、見学体験の受付を休止しています。</p>
                         </div>
 
                     </div>
 
-
                     <div class="recruitment-divider"></div>
-
 
                     <!-- メンバー募集 -->
                     <div class="recruitment-group">
 
                         <div class="recruitment-heading">
                             <span class="recruitment-icon" aria-hidden="true">♫</span>
-
                             <div>
                                 <h3>メンバー募集</h3>
                                 <p>私たちと一緒に歌う仲間を募集しています。</p>
                             </div>
                         </div>
 
-                        <div
-                            id="memberOpen"
-                            class="recruitment-box recruitment-open"
-                            hidden
-                        >
+                        <div id="memberOpen" class="recruitment-box recruitment-open" hidden>
                             <span class="status status-open">募集中</span>
                             <p>新しいメンバーを募集しています。</p>
-                            <a href="#application" class="text-link">
-                                入会について問い合わせる
-                            </a>
+                            <a href="#application" class="text-link">入会について問い合わせる</a>
                         </div>
 
-                        <div
-                            id="memberClosed"
-                            class="recruitment-box recruitment-closed"
-                            hidden
-                        >
+                        <div id="memberClosed" class="recruitment-box recruitment-closed" hidden>
                             <span class="status status-closed">募集休止中</span>
                             <p>現在、メンバー募集を休止しています。</p>
                         </div>
 
                     </div>
 
-
                     <div class="recruitment-divider"></div>
 
-
                     <!-- 募集要項 -->
-                    <div
-                        class="recruitment-guidelines"
-                        id="recruitmentGuidelines"
-                        hidden
-                    >
-                        <p class="recruitment-eyebrow">
-                            RECRUITMENT GUIDELINES
-                        </p>
-
+                    <div class="recruitment-guidelines" id="recruitmentGuidelines" hidden>
+                        <p class="recruitment-eyebrow">RECRUITMENT GUIDELINES</p>
                         <h3>募集要項</h3>
 
                         <p class="guidelines-intro">
@@ -498,80 +494,61 @@
 
                             <div class="guidelines-item">
                                 <dt>募集内容</dt>
-                                <dd>
-                                    ジャズコーラスの活動に参加してくださるメンバー
-                                </dd>
+                                <dd>ジャズコーラスの活動に参加してくださるメンバー</dd>
                             </div>
 
                             <div class="guidelines-item">
                                 <dt>経験について</dt>
-                                <dd>
-                                    経験の有無など、気になることはお問い合わせください。
-                                </dd>
+                                <dd>経験の有無など、気になることはお問い合わせください。</dd>
                             </div>
 
                             <div class="guidelines-item">
                                 <dt>活動場所・日時</dt>
                                 <dd>
-                                    詳しい活動場所や日時については、
-                                    お問い合わせ時にご案内いたします。
+                                    詳しい活動場所や日時については、<br>
+                                    練習日：月3回　木曜日<br>
+                                    19:00～21:00（予定）<br>
+                                    練習場所：中央公民館の視聴覚室(2F)となります。
                                 </dd>
                             </div>
 
                             <div class="guidelines-item">
                                 <dt>会費・費用</dt>
-                                <dd>
-                                    費用については、事前にお問い合わせください。
-                                </dd>
+                                <dd>費用については、事前にお問い合わせください。</dd>
                             </div>
 
                             <div class="guidelines-item">
                                 <dt>体験について</dt>
                                 <dd>
-                                    活動体験をご希望の方は、
-                                    下記フォームからお申し込みください。
+                                    見学体験をご希望の方は、
+                                    下記フォームからお申し込みください。<br>
+                                    お電話でのお問い合わせも可能です。
                                 </dd>
                             </div>
 
                         </dl>
 
                         <p class="guidelines-note">
-                            ※募集状況や活動内容の詳細は、
-                            時期によって異なる場合があります。
+                            ※募集状況や活動内容の詳細は、時期によって異なる場合があります。
                         </p>
                     </div>
 
-
                     <div class="recruitment-divider"></div>
 
-
                     <!-- 応募フォーム -->
-                    <div
-                        class="application-area"
-                        id="applicationArea"
-                        hidden
-                    >
+                    <div class="application-area" id="applicationArea" hidden>
 
                         <div class="application-heading">
-                            <p class="recruitment-eyebrow">
-                                APPLICATION FORM
-                            </p>
-
+                            <p class="recruitment-eyebrow">APPLICATION FORM</p>
                             <h3>応募・お問い合わせフォーム</h3>
-
                             <p>
-                                活動体験やメンバー募集について、
+                                見学体験やメンバー募集について、
                                 こちらのフォームからお問い合わせいただけます。
                                 必要事項をご入力のうえ、送信してください。
                             </p>
                         </div>
 
-                        <form
-                            id="applicationForm"
-                            class="application-form"
-                            action=""
-                            method="POST"
-                        >
+                        <form id="applicationForm" class="application-form" action="" method="POST">
 
                             <div class="form-group">
                                 <label for="applicationType">
@@ -579,31 +556,19 @@
                                     <span class="required">必須</span>
                                 </label>
 
-                                <select
-                                    id="applicationType"
-                                    name="お問い合わせ内容"
-                                    required
-                                >
+                                <select id="applicationType" name="お問い合わせ内容" required>
                                     <option value="">選択してください</option>
-                                    <option value="活動体験の申し込み">
-                                        活動体験の申し込み
-                                    </option>
-                                    <option value="メンバー募集について">
-                                        メンバー募集について
-                                    </option>
-                                    <option value="その他のお問い合わせ">
-                                        その他のお問い合わせ
-                                    </option>
+                                    <option value="見学体験の申し込み">見学体験の申し込み</option>
+                                    <option value="メンバー募集について">メンバー募集について</option>
+                                    <option value="その他のお問い合わせ">その他のお問い合わせ</option>
                                 </select>
                             </div>
-
 
                             <div class="form-group">
                                 <label for="applicantName">
                                     お名前
                                     <span class="required">必須</span>
                                 </label>
-
                                 <input
                                     type="text"
                                     id="applicantName"
@@ -614,13 +579,11 @@
                                 >
                             </div>
 
-
                             <div class="form-group">
                                 <label for="applicantEmail">
                                     メールアドレス
                                     <span class="required">必須</span>
                                 </label>
-
                                 <input
                                     type="email"
                                     id="applicantEmail"
@@ -631,12 +594,8 @@
                                 >
                             </div>
 
-
                             <div class="form-group">
-                                <label for="applicantPhone">
-                                    電話番号
-                                </label>
-
+                                <label for="applicantPhone">電話番号</label>
                                 <input
                                     type="tel"
                                     id="applicantPhone"
@@ -646,26 +605,18 @@
                                 >
                             </div>
 
-
                             <div class="form-group">
-                                <label for="preferredDate">
-                                    体験希望日
-                                </label>
-
+                                <label for="preferredDate">見学希望日</label>
                                 <input
                                     type="text"
                                     id="preferredDate"
-                                    name="体験希望日"
+                                    name="見学希望日"
                                     placeholder="ご希望の日程があればご記入ください"
                                 >
                             </div>
 
-
                             <div class="form-group">
-                                <label for="applicantMessage">
-                                    お問い合わせ内容・メッセージ
-                                </label>
-
+                                <label for="applicantMessage">お問い合わせ内容・メッセージ</label>
                                 <textarea
                                     id="applicantMessage"
                                     name="メッセージ"
@@ -673,7 +624,6 @@
                                     placeholder="ご質問やご希望などをご自由にご記入ください。"
                                 ></textarea>
                             </div>
-
 
                             <div class="form-consent">
                                 <label>
@@ -683,7 +633,6 @@
                                         value="同意する"
                                         required
                                     >
-
                                     <span>
                                         入力した情報をお問い合わせへの回答に
                                         利用することに同意します。
@@ -691,11 +640,7 @@
                                 </label>
                             </div>
 
-
-                            <button
-                                type="submit"
-                                class="button button-gold form-submit"
-                            >
+                            <button type="submit" class="button button-gold form-submit">
                                 送信内容を確認して送信
                             </button>
 
@@ -713,15 +658,10 @@
                         </form>
                     </div>
 
-
                     <!-- 受付休止中の案内 -->
-                    <div
-                        id="applicationUnavailable"
-                        class="application-unavailable"
-                        hidden
-                    >
+                    <div id="applicationUnavailable" class="application-unavailable" hidden>
                         <p>
-                            現在、活動体験およびメンバー募集の受付を休止しています。
+                            現在、見学体験およびメンバー募集の受付を休止しています。
                             募集再開までお待ちください。
                         </p>
                     </div>
@@ -729,7 +669,6 @@
                 </div>
             </div>
         </section>
-
 
         <!-- CONTACT -->
         <section class="section contact" id="contact">
@@ -742,7 +681,7 @@
                 </div>
 
                 <p class="contact-message">
-                    活動体験やメンバー募集、活動についてのお問い合わせは
+                    見学体験やメンバー募集、活動についてのお問い合わせは
                     <br class="desktop-only">
                     お電話または応募フォームにてお願いいたします。
                 </p>
@@ -754,9 +693,7 @@
 
                     <div class="contact-detail">
                         <span>PHONE</span>
-                        <a href="tel:09024599061">
-                            090-2459-9061
-                        </a>
+                        <a href="tel:09024599061">090-2459-9061</a>
                     </div>
 
                     <div class="contact-detail">
@@ -772,7 +709,6 @@
         </section>
 
     </main>
-
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -790,7 +726,6 @@
 
     </footer>
 
-
     <!-- BACK TO TOP -->
     <button
         class="back-to-top"
@@ -801,9 +736,10 @@
         <span aria-hidden="true">↑</span>
     </button>
 
-
     <!-- JavaScript -->
     <script src="js/main.js"></script>
+    <script src="js/gallery-data.js"></script>
+    <script src="js/gallery.js"></script>
 
 </body>
 </html>
