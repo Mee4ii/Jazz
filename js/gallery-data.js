@@ -15,6 +15,26 @@ window.galleryData = {
             src: "img/gallery/event/img3.png",
             alt: "ライブ・イベントの写真",
             caption: "ライブ・イベント"
+        },
+        {
+            src: "img/gallery/event/img9.JPG",
+            alt: "ライブ・イベントの写真",
+            caption: "ライブ・イベント"
+        },
+        {
+            src: "img/gallery/event/img10.JPG",
+            alt: "ライブ・イベントの写真",
+            caption: "ライブ・イベント"
+        },
+        {
+            src: "img/gallery/event/img11.JPG",
+            alt: "ライブ・イベントの写真",
+            caption: "ライブ・イベント"
+        },
+        {
+            src: "img/gallery/event/img12.JPG",
+            alt: "ライブ・イベントの写真",
+            caption: "ライブ・イベント"
         }
     ],
 
@@ -31,6 +51,16 @@ window.galleryData = {
         },
         {
             src: "img/gallery/group/img6.jpg",
+            alt: "メンバーの集合写真",
+            caption: "Buddy's Jazz Choir メンバー"
+        },
+        {
+            src: "img/gallery/group/img7.JPG",
+            alt: "メンバーの集合写真",
+            caption: "Buddy's Jazz Choir メンバー"
+        },
+        {
+            src: "img/gallery/group/img8.JPG",
             alt: "メンバーの集合写真",
             caption: "Buddy's Jazz Choir メンバー"
         }
